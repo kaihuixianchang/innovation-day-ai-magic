@@ -148,6 +148,13 @@ header{padding:34px 0 24px;border-bottom:1px solid var(--line)}
 .sec-head{margin:118px 0 28px}
 .sec-head .no{font-family:var(--serif);font-size:13px;letter-spacing:.42em;color:var(--gold);font-weight:700}
 .sec-head h2{font-family:var(--cjk);font-weight:700;font-size:clamp(30px,3.4vw,44px);letter-spacing:.03em;margin:10px 0 6px}
+.mission-vision{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 34px}
+.purpose-card{padding:22px 24px;border:1px solid rgba(212,165,116,.26);border-radius:14px;
+  background:linear-gradient(145deg,rgba(36,57,43,.86),rgba(22,40,29,.9));box-shadow:0 12px 30px rgba(0,0,0,.24)}
+.purpose-label{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:.22em;color:var(--gold)}
+.purpose-question{margin:4px 0 12px;color:var(--muted);font-family:var(--serif);font-size:10px;letter-spacing:.2em}
+.purpose-card h3{margin:0 0 12px;color:var(--gold-hi);font-family:var(--cjk);font-size:clamp(16px,1.7vw,22px);line-height:1.55}
+.purpose-card p{margin:0;color:#dcd2b8;font-family:var(--sans);font-size:clamp(11px,1vw,14px);line-height:1.9;letter-spacing:.035em}
 .tool-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:34px}
 .tool-card{display:grid;min-height:64px;place-items:center;padding:12px 8px;border:1px solid rgba(212,165,116,.24);
   border-radius:12px;background:rgba(255,255,255,.045);color:var(--gold-hi);font-family:var(--serif);
@@ -299,6 +306,7 @@ body.dim #rider{opacity:0!important}
   #rider{right:calc(min(8.5vw,112px) + 2px)}}
 @media(max-width:640px){#rider{width:74px;right:2px}
   .hero h1 .l2{font-size:clamp(42px,12vw,60px)}.book{padding:26px 24px 28px}
+  .mission-vision{grid-template-columns:1fr}
   .tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .tool-card:last-child{grid-column:1/-1}
   .takeaways-head{align-items:flex-start;flex-direction:column;gap:2px}}
@@ -333,6 +341,20 @@ body.dim #rider{opacity:0!important}
       <div class="sec-head">
         <div class="no">CHAPTER 01 · INNOVATION DAY</div>
         <h2>我在这里学到</h2>
+      </div>
+
+      <div class="mission-vision">
+        <article class="purpose-card">
+          <div class="purpose-label">使命 · OUR MISSION</div>
+          <div class="purpose-question">(WHY DO WE EXIST)</div>
+          <h3>卓越运营，智慧共创，成就未来</h3>
+          <p>WE POWER MICHELIN'S SUCCESS BY DRIVING HIGH-PERFORMING, SUSTAINABLE BUSINESS PROCESSES AND OPERATIONS, ELEVATING EXPERIENCES AND FOSTERING EXCELLENCE AND INNOVATION</p>
+        </article>
+        <article class="purpose-card">
+          <div class="purpose-label">愿景 · OUR VISION</div>
+          <div class="purpose-question">(OUR ASPIRATION)</div>
+          <p>INSPIRED BY A PASSION FOR EXCELLENCE, WE DELIVER INNOVATIVE, VALUE-DRIVEN SOLUTIONS TO ACHIEVE SUPERIOR RESULTS AND SUPPORT MICHELIN'S 2030 AMBITIONS</p>
+        </article>
       </div>
 
       <div class="tool-grid" aria-label="Innovation Day 工具">
