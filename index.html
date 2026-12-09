@@ -145,10 +145,18 @@ header{padding:34px 0 24px;border-bottom:1px solid var(--line)}
 .scrollbox p{font-family:var(--cjk);font-weight:600;font-size:19px;line-height:1.95;letter-spacing:.06em}
 
 /* 通用章节头 */
-.sec-head{margin:118px 0 42px}
+.sec-head{margin:118px 0 28px}
 .sec-head .no{font-family:var(--serif);font-size:13px;letter-spacing:.42em;color:var(--gold);font-weight:700}
 .sec-head h2{font-family:var(--cjk);font-weight:700;font-size:clamp(30px,3.4vw,44px);letter-spacing:.03em;margin:10px 0 6px}
-.sec-head p{font-size:13px;color:var(--muted);letter-spacing:.34em}
+.tool-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:34px}
+.tool-card{display:grid;min-height:64px;place-items:center;padding:12px 8px;border:1px solid rgba(212,165,116,.24);
+  border-radius:12px;background:rgba(255,255,255,.045);color:var(--gold-hi);font-family:var(--serif);
+  font-size:clamp(12px,1.3vw,16px);font-weight:600;letter-spacing:.03em;text-align:center;
+  transition:transform .25s ease,border-color .25s ease,background .25s ease}
+.tool-card:hover{transform:translateY(-3px);border-color:rgba(212,165,116,.65);background:rgba(212,165,116,.1)}
+.takeaways-head{display:flex;align-items:baseline;gap:16px;margin:0 0 22px}
+.takeaways-head h3{font-family:var(--cjk);font-size:clamp(20px,2.4vw,27px);font-weight:700;color:var(--ink)}
+.takeaways-head p{font-family:var(--serif);font-size:11px;color:var(--muted);letter-spacing:.3em}
 
 /* 三本魔法书：Takeaways */
 .books{display:grid;gap:28px}
@@ -290,7 +298,10 @@ body.dim #rider{opacity:0!important}
   .scene .prop,.scene .sunmoon,.scene .moon,.scene .cap{display:none}
   #rider{right:calc(min(8.5vw,112px) + 2px)}}
 @media(max-width:640px){#rider{width:74px;right:2px}
-  .hero h1 .l2{font-size:clamp(42px,12vw,60px)}.book{padding:26px 24px 28px}}
+  .hero h1 .l2{font-size:clamp(42px,12vw,60px)}.book{padding:26px 24px 28px}
+  .tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tool-card:last-child{grid-column:1/-1}
+  .takeaways-head{align-items:flex-start;flex-direction:column;gap:2px}}
 </style>
 </head>
 <body class="intro-hero">
@@ -320,8 +331,20 @@ body.dim #rider{opacity:0!important}
 
     <section>
       <div class="sec-head">
-        <div class="no">CHAPTER 01 · THREE TAKEAWAYS</div>
-        <h2>我在这里学到的三件事</h2>
+        <div class="no">CHAPTER 01 · INNOVATION DAY</div>
+        <h2>我在这里学到</h2>
+      </div>
+
+      <div class="tool-grid" aria-label="Innovation Day 工具">
+        <div class="tool-card">Aurora</div>
+        <div class="tool-card">Clipchamp</div>
+        <div class="tool-card">VS Code</div>
+        <div class="tool-card">Copilot Premium</div>
+        <div class="tool-card">RPA</div>
+      </div>
+
+      <div class="takeaways-head">
+        <h3>三个 Takeaways</h3>
         <p>LEARN · CREATE · ACT</p>
       </div>
 
@@ -374,7 +397,7 @@ body.dim #rider{opacity:0!important}
       <div class="eyebrow">ACT NOW · IT'S YOUR TURN</div>
       <h2>现在轮到你。<br>点开它，把你那个一直没做的点子，做出来。</h2>
       <p>Learn, Create, Act——让魔法，落到你的手里。</p>
-      <button class="btn" id="cta">现在就开始 · 做出你的点子 <span class="arrow">→</span></button>
+      <button class="btn" id="cta">现在开始，定义属于你的可能性 <span class="arrow">→</span></button>
     </section>
 
     <footer class="footer">Learn · Create · Act</footer>
