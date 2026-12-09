@@ -516,6 +516,7 @@ document.addEventListener('click',function(e){
     e.preventDefault();e.stopImmediatePropagation();
     body.classList.remove('intro-hero');body.classList.add('intro-box');
     hint.textContent='再点击屏幕，进入完整体验';
+    document.querySelector('.scrollbox').scrollIntoView({behavior:'smooth',block:'center'});
   }else if(body.classList.contains('intro-box')){
     e.preventDefault();e.stopImmediatePropagation();
     body.classList.remove('intro-box');
