@@ -287,8 +287,8 @@ body.dim #rider{opacity:0!important}
       <div class="eyebrow"><span class="hourglass">⏳</span> IT'S MY 60 SECONDS</div>
       <h1>
         <span class="magic">今天，我学会了</span>
-        <span class="l2">一门叫 <em>AI</em> 的魔法</span>
-        <span class="l3">它让想象，更快落地</span>
+        <span class="l2"><em>AI</em>魔法</span>
+        <span class="l3">让想象得以落地</span>
       </h1>
       <div class="scrollbox">
         <p>你没来现场，没关系<br>这门魔法，我隔空交给你</p>
@@ -334,8 +334,8 @@ body.dim #rider{opacity:0!important}
 
     <section class="circle-sec">
       <div class="circle-text">
-        <h2>三件事，<br>熔成一句咒语</h2>
-        <p>当「打破壁垒 · 极速迭代 · 分享共振」在你心里合而为一，剩下的就只有一个动作——念出它。</p>
+        <h2>多说不如多做</h2>
+        <p>让「想象」变成「实践」，让复杂的流程因你的尝试而变得更加便捷。</p>
         <div class="rune-tip">点击中央 <b>魔法学院</b>，淬炼你的咒语</div>
       </div>
       <div class="orbit" id="orbit">
@@ -343,15 +343,15 @@ body.dim #rider{opacity:0!important}
         <div class="ring b"></div>
         <div class="ring c"></div>
         <div class="core" id="core">魔法学院<small>ACADEMY</small></div>
-        <div class="spell-word" id="spellWord">想象即咒语</div>
+        <div class="spell-word" id="spellWord">想象即实践</div>
       </div>
     </section>
 
     <section class="end">
       <div class="eyebrow">ACT NOW · IT'S YOUR TURN</div>
-      <h2>咒语熟了<br>现在，念出它</h2>
-      <p>三件事你已经带走。<br>剩下最后一步——把它念出来，让这门魔法真正落到你手里。</p>
-      <button class="btn" id="cta">念出咒语 · 施放魔法 <span class="arrow">→</span></button>
+      <h2>现在轮到你。<br>点开它，把你那个一直没做的点子，做出来。</h2>
+      <p>Learn, Create, Act——让魔法，落到你的手里。</p>
+      <button class="btn" id="cta">现在就开始 · 做出你的点子 <span class="arrow">→</span></button>
     </section>
 
     <footer class="footer">Learn · Create · Act</footer>
@@ -505,10 +505,10 @@ document.getElementById('core').addEventListener('click',function(){
     spell.style.transform='translate(-50%,-50%) scale(1.06)';
     burst(cx,cy,40,140);
     var tip=document.querySelector('.rune-tip');
-    if(tip) tip.innerHTML='咒语已成 · <b>向下，念出它</b> ↓';
+    if(tip) tip.innerHTML='点子成形 · <b>向下，开始行动</b> ↓';
   }, 120*runes.length + 220);
 
-  // 咒语稳定后 → 自然引导到 CTA（承上启下的关键：让用户顺着"念出咒语"滑到行动区）
+  // 动画完成后 → 自然引导到行动号召
   setTimeout(function(){
     var end=document.querySelector('.end');
     if(end) end.scrollIntoView({behavior:'smooth',block:'center'});
