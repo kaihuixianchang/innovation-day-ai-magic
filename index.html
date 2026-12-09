@@ -420,6 +420,10 @@ body.dim #rider{opacity:0!important}
 <canvas id="fireworks"></canvas>
 
 <script>
+if(document.body.classList.contains('intro-hero')){
+  document.documentElement.scrollTop=0;
+  document.body.scrollTop=0;
+}
 /* ===== 星空 + 流星 ===== */
 (function(){
   var bg=document.getElementById('bg');
